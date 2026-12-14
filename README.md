@@ -1,4 +1,4 @@
 # Hi, I'm Harsha 👋
 ### Full-stack developer building toward AI/ML
 
-**Tech stack:** JavaScript · TypeScript · Python · Java · React · Next.js · React Native · Node.js · PostgreSQL · AWS
+![Tech stack](https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,nodejs,postgres,aws)
